@@ -1,0 +1,11 @@
+echo "__pycache__/
+*.pyc
+.env
+venv/
+media/
+staticfiles/
+*.log
+db.sqlite3
+.DS_Store
+.idea/
+.vscode/" > .gitignore
